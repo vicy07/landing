@@ -12,3 +12,5 @@ private repository or workspace instead.
 Only add content that is deliberately intended to be published as part of the
 site. Before committing a new file, verify that both its content and its path
 are safe to expose publicly.
+
+Public profiles should emphasise relevant expertise, selected outcomes and service fit rather than a complete CV. Keep detailed career chronology, dated credentials, private contact information, internal project details and private infrastructure configuration outside this repository. Preserve public contact aliases, LinkedIn, structured metadata and llms.txt as intentional discovery channels.

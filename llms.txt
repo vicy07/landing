@@ -12,7 +12,7 @@ Clarity Creates Freedom is the public website of Viktors Jesilevskis, an Enginee
 ## Pages
 
 - https://niceit.space/ — overview and ways to work together.
-- https://niceit.space/cv.html — engineering and platform leadership profile and experience.
+- https://niceit.space/cv.html — selected engineering and platform leadership experience and expertise; detailed CV discussed after the mandate is established.
 - https://niceit.space/fractional-cto.html — fractional CTO advisory, fit and first-month working outputs.
 - https://niceit.space/mentoring.html — mentoring format, scope and contact route.
 - https://niceit.space/lab.html — selected engineering projects and working methods.
@@ -25,3 +25,7 @@ Clarity Creates Freedom is the public website of Viktors Jesilevskis, an Enginee
 - Mentoring: mentoring@niceit.space
 
 The site is in English. Mentoring sessions are available online in English or Russian.
+
+## Enquiries
+
+For leadership or advisory opportunities, include the company or client context, your role or agency, the mandate, team and scope, and timing. For a confidential search, anonymised client context is sufficient for an initial discussion. A detailed CV is not published on this site.
